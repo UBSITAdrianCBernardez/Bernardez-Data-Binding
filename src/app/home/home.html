@@ -1,0 +1,9 @@
+<h1>{{ appTitle }}</h1>
+
+<p>Today is: {{ currentDate | date:'fullDate' }}</p>
+
+<img [src]="userImageUrl" alt="User Avatar" width="120" />
+
+<div [class.highlighted]="isHighlighted">
+  This box is highlighted when isHighlighted = true
+</div>
